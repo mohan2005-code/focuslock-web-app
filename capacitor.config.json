@@ -1,0 +1,15 @@
+{
+  "appId": "app.focuslock.android",
+  "appName": "FocusLock",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#09090b"
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#09090b",
+      "overlaysWebView": false
+    }
+  }
+}

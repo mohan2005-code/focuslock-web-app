@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="title_activity_main">FocusLock</string>
+    <string name="package_name">app.focuslock.android</string>
+    <string name="custom_url_scheme">app.focuslock.android</string>
+</resources>
